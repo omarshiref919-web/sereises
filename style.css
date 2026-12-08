@@ -1,0 +1,377 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --bg: #080808;
+    --card: #111111;
+    --card-light: #181818;
+    --gold: #d6ad60;
+    --text: #f5f5f5;
+    --muted: #999;
+    --border: rgba(255, 255, 255, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 45px 7%;
+    line-height: 1.6;
+}
+
+/* INTRODUCTION */
+
+#intoduction {
+    max-width: 1100px;
+    margin: 0 auto 90px;
+    text-align: center;
+    animation: fadeUp 1s ease both;
+}
+
+#intoduction h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 900;
+    letter-spacing: -3px;
+    margin-bottom: 35px;
+    background: linear-gradient(120deg, #fff 30%, var(--gold));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+#intoduction img {
+    width: 100%;
+    max-width: 950px;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #000;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.6);
+}
+
+/* SERIES CARDS */
+
+#the-sopranos,
+#got,
+#Twd,
+#stranger,
+#aot {
+    max-width: 1000px;
+    margin: 0 auto 55px;
+    padding: 30px;
+    background: linear-gradient(145deg, #151515, #0e0e0e);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.35s ease, border-color 0.35s ease,
+                box-shadow 0.35s ease;
+    animation: fadeUp 0.8s ease both;
+}
+
+#the-sopranos:hover,
+#got:hover,
+#Twd:hover,
+#stranger:hover,
+#aot:hover {
+    transform: translateY(-7px);
+    border-color: rgba(214, 173, 96, 0.5);
+    box-shadow: 0 20px 55px rgba(0, 0, 0, 0.35);
+}
+
+/* SERIES TITLES */
+
+#the-sopranos h2,
+#got h2,
+#Twd h2,
+#stranger h2,
+#aot h2 {
+    font-size: clamp(1.6rem, 4vw, 2.3rem);
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 22px;
+    position: relative;
+    padding-left: 17px;
+}
+
+#the-sopranos h2::before,
+#got h2::before,
+#Twd h2::before,
+#stranger h2::before,
+#aot h2::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8%;
+    height: 84%;
+    width: 4px;
+    background: var(--gold);
+    border-radius: 10px;
+}
+
+/* SERIES POSTERS */
+
+#the-sopranos > img,
+#got > img,
+#Twd > img,
+#stranger > img,
+#aot > img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #050505;
+    border-radius: 13px;
+    border: 1px solid var(--border);
+}
+
+/* INFORMATION AREA */
+
+#the-sopranos ul,
+#got ul,
+#Twd ul,
+#stranger ul,
+#aot ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 22px;
+    padding: 18px 22px;
+    background: var(--card-light);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+/* RATING */
+
+.rating {
+    color: var(--gold);
+    font-size: 1.1rem;
+    font-weight: 800;
+    background: rgba(214, 173, 96, 0.1);
+    padding: 9px 15px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+/* CHARACTER LABEL */
+
+#the-sopranos ul li:nth-child(2),
+#got ul li:nth-child(2),
+#Twd ul li:nth-child(2),
+#stranger ul li:nth-child(2),
+#aot ul li:nth-child(2) {
+    margin-left: auto;
+    color: var(--muted);
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+/* CHARACTER NAME */
+
+.mycharacter {
+    color: var(--text);
+    font-size: 0.95rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* CHARACTER IMAGES */
+
+#the-sopranos ul img,
+#got ul img,
+#Twd ul img,
+#stranger ul img,
+#aot ul img {
+    width: 75px;
+    height: 90px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+    border: 2px solid var(--gold);
+    transition: transform 0.3s ease;
+    flex-shrink: 0;
+}
+
+#the-sopranos ul img:hover,
+#got ul img:hover,
+#Twd ul img:hover,
+#stranger ul img:hover,
+#aot ul img:hover {
+    transform: scale(1.07);
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: #080808;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #484034;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gold);
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    body {
+        padding: 25px 5%;
+    }
+
+    #intoduction {
+        margin-bottom: 55px;
+    }
+
+    #intoduction h1 {
+        letter-spacing: -1.5px;
+    }
+
+    #the-sopranos,
+    #got,
+    #Twd,
+    #stranger,
+    #aot {
+        padding: 17px;
+        margin-bottom: 30px;
+        border-radius: 15px;
+    }
+
+    #the-sopranos ul,
+    #got ul,
+    #Twd ul,
+    #stranger ul,
+    #aot ul {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    #the-sopranos ul li:nth-child(2),
+    #got ul li:nth-child(2),
+    #Twd ul li:nth-child(2),
+    #stranger ul li:nth-child(2),
+    #aot ul li:nth-child(2) {
+        font-size: 0.7rem;
+    }
+
+    .mycharacter {
+        font-size: 0.8rem;
+    }
+
+    #the-sopranos ul img,
+    #got ul img,
+    #Twd ul img,
+    #stranger ul img,
+    #aot ul img {
+        width: 62px;
+        height: 76px;
+    }
+}
+/* STRANGER THINGS POSTER */
+
+#stranger > img {
+    object-fit: cover;
+    object-position: center 35%;
+    background: #000;
+}
+/* THE SOPRANOS */
+#the-sopranos h2 {
+    color: #b33a36;
+    font-family: 'Arial Narrow', sans-serif;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+}
+
+#the-sopranos h2::before {
+    background: #b33a36;
+}
+
+/* GAME OF THRONES */
+#got h2 {
+    background: linear-gradient(
+        90deg,
+        #ffffff 0%,
+        #e5edf4 45%,
+        #58ace9 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-family: Georgia, serif;
+    font-weight: 700;
+    letter-spacing: 0;
+}
+
+#got h2::before {
+    background: linear-gradient(180deg, #fff, #69a5cf);
+}
+
+/* THE WALKING DEAD */
+#Twd h2 {
+    color: #f0f5ee;
+    color-scheme: var(--bg);
+    font-family: 'Arial Narrow', sans-serif;
+    font-weight: 800;
+    letter-spacing: -1.2px;
+}
+
+#Twd h2::before {
+    background: #aaa995;
+}
+
+/* STRANGER THINGS */
+#stranger h2 {
+    color: #d52b32;
+    font-family: Georgia, serif;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-shadow: 0 0 12px rgba(213, 43, 50, 0.2);
+}
+
+#stranger h2::before {
+    background: #d52b32;
+}
+
+/* ATTACK ON TITAN */
+#aot h2 {
+    color: #c18b68;
+    font-family: Georgia, serif;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+#aot h2::before {
+    background: #a94335;
+}
